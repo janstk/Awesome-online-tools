@@ -57,6 +57,14 @@ check their papers, emails, and other important documents.
 - [TableConvert](https://tableconvert.com/) - A powerful online table editor that converts between CSV, HTML and Markdown. Easy to convert html tables to SQL, JSON, XML and Text, Makes it easier to work with tables.
 - [JWT Decoder](https://jwt.ssotools.com/) - An online JWT decoder tool, that can be used to decode and verify the JWT. 
 - [Font Picker](https://font-picker.com) - Browse, preview and compare hundreds of Google Fonts in real-time. Find the perfect typeface with live preview — no signup needed.
+- [Color Palette](https://color-palette.net) - Generate harmonious color schemes with complementary, analogous, triadic or monochromatic modes. Copy HEX codes instantly.
+- [Deadline Calculator](https://deadline-calculator.com) - Calculate end dates, business days and working hours with holiday calendars for multiple countries.
+- [Check My Password](https://check-my-password.com) - Test your password strength with instant crack-time estimates. 100% client-side, your password never leaves your browser.
+- [Maze Creator](https://maze-creator.com) - Generate unlimited mazes of any size and difficulty. Solve any maze instantly with the built-in solver.
+- [Pseudo Generator](https://pseudo-generator.com) - Generate unique usernames, character names and nicknames for creative projects. Bilingual FR/EN.
+- [Actual Ruler](https://actual-ruler.com) - Measure real-world objects using your screen. Calibrate to any screen size for accurate inch and cm measurements.
+- [Tap Tempo](https://tap-tempo.net) - Find the BPM of any song by tapping along. Use as metronome and convert note frequencies.
+- [Cover Letter Generator](https://cover-letter-generator.com) - Create professional cover letters with multiple templates. Export to PDF, bilingual FR/EN.
 
 
 
