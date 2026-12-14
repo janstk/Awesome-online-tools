@@ -59,6 +59,8 @@ check their papers, emails, and other important documents.
 
 
 
+- [ShortURL Wiki](https://shorturl.wiki/en/) - Shorten a URL and download its QR code without an account; the public web tool is free, while recurring API use has separate paid plans.
+
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](http://creativecommons.org/publicdomain/zero/1.0/)
