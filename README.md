@@ -58,6 +58,7 @@ check their papers, emails, and other important documents.
 - [JWT Decoder](https://jwt.ssotools.com/) - An online JWT decoder tool, that can be used to decode and verify the JWT. 
 
 
+- [CalcVerda](https://calcverda.blogspot.com/) - Free finance calculators and everyday tools (mortgage, loan, compound interest, paycheck, word counter), no sign-up.
 
 ## License
 
