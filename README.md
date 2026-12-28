@@ -58,6 +58,7 @@ check their papers, emails, and other important documents.
 - [JWT Decoder](https://jwt.ssotools.com/) - An online JWT decoder tool, that can be used to decode and verify the JWT. 
 
 
+- [HTML Tools](https://huain12.github.io/html-tools/) - Format, minify and live-preview HTML in your browser.
 
 ## License
 
