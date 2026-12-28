@@ -7,9 +7,11 @@ A list of awesome online tools
 - [KouTu](https://www.gaoding.com/koutu/) - 画几笔，3秒稿定透明背景
 - [SmartResize]( https://www.smartresize.com) - The fastest & smartest online batch image resize & crop tool in the world
 - [Bigjpg](http://bigjpg.com) - AI人工智能图片放大
-- [SpriteCow](http://www.spritecow.com) - Sprite Cow helps you get the background-position, width and height of sprites within a spritesheet as a nice bit of copyable css. 
+- [SpriteCow](http://www.spritecow.com) - Sprite Cow helps you get the background-position, width and height of sprites within a spritesheet as a nice bit of copyable css.
+  
 - [Icomoon]( https://icomoon.io/app/#/select) - IcoMoon App - Icon Font, SVG, PDF & PNG Generator
 - [SmallPDF](https://smallpdf.com/) - We make PDF easy.
+- [PDFBazaarHub](https://pdfbazaarhub.blogspot.com/) - Free PDF tools in your browser, no upload, no signup.
 - [Free Web Apps](https://123apps.com/)
 - [Regexr](https://regexr.com/) - RegExr is an online tool to learn, build, & test Regular Expressions (RegEx / RegExp).
 - [Regulex](https://jex.im/regulex/#!flags=&re=%5E(a%7Cb)*%3F%24) - JavaScript Regular Expression Visualizer
