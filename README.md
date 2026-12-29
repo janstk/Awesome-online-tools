@@ -46,6 +46,7 @@ check their papers, emails, and other important documents.
 - [CyberChef](https://gchq.github.io/CyberChef/) - The Cyber Swiss Army Knife
 - [Shapefly Diagram](http://d.shapefly.com) - Must Have Free Software Online About Diagram, Flowcharts & Shapes 
 - [Photofunia](http://photofunia.com/) - All effects - PhotoFunia: Free pic editor online with library of picture effects & photo filters
+- [LobbyClip photo layout](https://www.lobbyclip.com/) - Free two-photo layout previews and PNG downloads without signup; separate AI video generation is paid.
 - [AudioTag](http://audiotag.info/index.php) -  A free music-recognition service.
 - [PDFToWord](https://www.pdftoword.com/) - PDF to Word Converter – 100% Free
 - [Mergely](http://www.mergely.com/editor) - Diff online, merge documents
